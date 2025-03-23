@@ -2,7 +2,7 @@
 
 ## Project Goals
 - Showcase massage therapy services
-- Allow online booking ([Booking System Requirements]()./Booking-System-Requirements.md)
+- Allow online booking ([Booking System Requirements](./Booking-System-Requirements.md))
 - Build email subscriber list
 
 ## User Personas
